@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ban hang</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>cua hang luu niem!</h1>
+        <nav>
+            <ul>
+                <li><a href="#">Trang chủ</a></li>
+                <li><a href="#">Sản phẩm</a></li>
+                <li><a href="#">Giới thiệu</a></li>
+                <li><a href="#">Liên hệ</a></li>
+            </ul>
+        </nav>
+        <div class="cart-box">
+  🛒 Giỏ hàng: <span id="cartCount">0</span> món
+  · <span id="cartTotal">0 ₫</span>
+  <button id="clearCart" type="button">Xóa</button>
+</div>
+    </header>
+    <main>
+      <section class="products">
+    <h2>Sản phẩm nổi bật</h2>
+
+    <div class="product-list">
+
+        <article class="product-card">
+            <img src="https://placehold.co/250x180?text=Laptop" alt="Laptop">
+            <h3>Laptop Dell</h3>
+            <p>Giá: 15.000.000 VNĐ</p>
+            <button
+                class="add-to-cart"
+                data-id="1"
+                data-name="Laptop Dell"
+                data-price="15000000">
+                Thêm vào giỏ hàng
+            </button> <button>Mua ngay</button>
+        </article>
+
+        <article class="product-card">
+            <img src="https://placehold.co/250x180?text=Phone" alt="Điện thoại">
+            <h3>iPhone</h3>
+            <p>Giá: 20.000.000 VNĐ</p>
+            <button
+                class="add-to-cart"
+                data-id="2"
+                data-name="iPhone"
+                data-price="20000000">
+                Thêm vào giỏ hàng
+            </button> <button>Mua ngay</button>
+        </article>
+
+        <article class="product-card">
+            <img src="https://placehold.co/250x180?text=Headphones" alt="Tai nghe">
+            <h3>Tai nghe Bluetooth</h3>
+            <p>Giá: 500.000 VNĐ</p>
+            <button
+                class="add-to-cart"
+                data-id="3"
+                data-name="Tai nghe Bluetooth"
+                data-price="500000">
+                Thêm vào giỏ hàng
+            </button> <button>Mua ngay</button>
+        </article>
+
+    </div>
+</section>
+<footer>
+    <p>© 2026 TechZone</p>
+
+    <p>Địa chỉ: Hà Nội, Việt Nam</p>
+
+    <p>Email: techzone@example.com</p>
+</footer>
+
+ <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,174 @@
+/* Cài đặt chung cho toàn bộ trang */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f6fa;
+    color: #333;
+}
+/* HEADER */
+
+header {
+    background-color: #ffffff;
+    padding: 20px 60px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+header h1 {
+    color: #2563eb;
+    font-size: 28px;
+}
+
+header nav {
+    display: flex;
+    gap: 30px;
+}
+
+header nav a {
+    text-decoration: none;
+    color: #333;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+header nav a:hover {
+    color: #2563eb;
+}
+
+header button {
+    background-color: #2563eb;
+    color: white;
+
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+
+    cursor: pointer;
+}
+/* DANH SÁCH SẢN PHẨM */
+
+.products {
+    margin: 40px 60px;
+}
+
+.products h2 {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+.product-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.product-card {
+    background-color: white;
+    padding: 20px;
+
+    border-radius: 12px;
+    text-align: center;
+
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+
+    transition: transform 1s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.product-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+}
+
+.product-card h3 {
+    font-size: 20px;
+    margin: 15px 0;
+}
+
+.product-card p {
+    color: #e63946;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.product-card button {
+    background-color: #2563eb;
+    color: white;
+
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+
+    cursor: pointer;
+}
+
+.product-card button:hover {
+    background-color: #1e40af;
+}
+/* FOOTER */
+
+footer {
+    background-color: #1e293b;
+    color: white;
+
+    text-align: center;
+    padding: 30px;
+
+    margin-top: 50px;
+}
+
+footer p {
+    margin: 8px 0;
+}
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    header nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    main > section:first-child {
+        margin: 20px;
+        padding: 35px 15px;
+    }
+
+    .products {
+        margin: 20px;
+    }
+
+    .product-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .product-list {
+        grid-template-columns: 1fr;
+    }
+
+}
